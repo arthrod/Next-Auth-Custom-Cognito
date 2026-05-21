@@ -24,7 +24,7 @@
     "amazon-cognito-identity-js": "6.3.12",
     "formik": "2.4.6",
     "isomorphic-dompurify": "2.22.0",
-    "js-cookie": "3.0.5",
+    "js-cookie": "3.0.7",
     "next": "15.2.1",
     "next-auth": "4.24.11",
     "react": "19.0.0",
